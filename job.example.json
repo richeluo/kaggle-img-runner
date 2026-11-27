@@ -1,0 +1,18 @@
+{
+  "job_name": "example-portraits",
+  "output_zip": "example-portraits_output.zip",
+  "model": {
+    "base": "your-org/your-base-model-repo",
+    "gguf_repo": "your-org/your-gguf-repo",
+    "gguf_file": "model-Q4_K_M.gguf"
+  },
+  "pip": ["diffusers", "transformers", "accelerate", "gguf", "bitsandbytes", "safetensors"],
+  "steps": 12,
+  "true_cfg": 4.0,
+  "sizes": [[832, 1216]],
+  "negative_prompt": "blurry, deformed, extra fingers",
+  "sources": ["src1.png"],
+  "jobs": [
+    {"out": "out1.png", "seed": 42, "src": "src1.png", "prompt": "a portrait in warm window light, film grain"}
+  ]
+}
